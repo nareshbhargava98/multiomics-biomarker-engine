@@ -73,3 +73,15 @@ Each analysis response contains, in order:
 4. **Interpretation** - 2-5 bullets tied to numbers.
 5. **Robustness** - what was rerun (seed, method) and whether conclusions held.
 6. **Caveats** - limitations and the disclaimer: *research/educational use only; not validated for clinical or regulatory use; synthetic data only.*
+
+<!-- review-case -->
+## Synthetic review pair
+
+The [record reviewer](agents/showcase_agent.py) identifies missing fields. The [handoff checker](agents/handoff.py) rejects changed IDs, findings or review status. Follow the [case skill](skills/review-processing-notes/SKILL.md) from the project root. Neither agent needs credentials or a network connection.
+
+<!-- report-review -->
+## Report review
+
+[Which samples were held out?](SHOWCASE.md) · [Skill](skills/check-report/SKILL.md) · [Offline reviewer](agents/report.py)
+
+A split within simulated data is not independent clinical validation.

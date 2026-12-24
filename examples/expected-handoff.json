@@ -1,0 +1,12 @@
+{
+  "project": "multiomics-biomarker-engine",
+  "findings": [
+    {
+      "record_id": "SYN-02",
+      "missing_fields": [
+        "processing_notes"
+      ]
+    }
+  ],
+  "status": "Human review required"
+}

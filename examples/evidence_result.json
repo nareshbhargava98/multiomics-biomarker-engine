@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "project": "multiomics-biomarker-engine",
+  "agent": "Multi-omics record review agent",
+  "question": "Inspect processing documentation for a fabricated multi-omics record.",
+  "dataset": "Bundled synthetic example",
+  "records_reviewed": 2,
+  "records_with_missing_metadata": 1,
+  "findings": [
+    {
+      "record_id": "SYN-02",
+      "missing_fields": [
+        "processing_notes"
+      ]
+    }
+  ],
+  "status": "Human review required",
+  "disclaimer": "Metadata completeness only; not scientific, clinical, or regulatory evidence."
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "project": "multiomics-biomarker-engine",
+  "question": "Inspect processing documentation for a fabricated multi-omics record.",
+  "required_fields": [
+    "source",
+    "review_note",
+    "processing_notes"
+  ],
+  "records": [
+    {
+      "id": "SYN-01",
+      "metadata": {
+        "source": "Fabricated training record",
+        "review_note": "Illustrative example",
+        "processing_notes": "Documented in the example"
+      }
+    },
+    {
+      "id": "SYN-02",
+      "metadata": {
+        "source": "Fabricated training record",
+        "review_note": "Illustrative example",
+        "processing_notes": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+Check this aggregate example. Return only JSON. Report count (value), denominator (total) and percent (100 * value / total, rounded to two decimals). Copy project and sources exactly. Set status to "Human review required". No other keys or claims.
+{
+  "project": "multiomics-biomarker-engine",
+  "domain": "Molecular biology",
+  "title": "Which samples were held out?",
+  "baseline": "Simulated samples",
+  "observed": "Held-out samples",
+  "total": 150,
+  "value": 30,
+  "method": "Reconcile the evaluation subset with the 120 samples used for fitting.",
+  "interpretation": "The held-out subset is distinct from the fitting count. Reporting both makes the evaluation easier to interpret.",
+  "limitation": "A split within simulated data is not independent clinical validation.",
+  "sources": [
+    "README.md \u00b7 Demo output",
+    "src/mobiomarker/data/synthetic_clinical.csv"
+  ],
+  "dataset": "Synthetic project data or software checks"
+}

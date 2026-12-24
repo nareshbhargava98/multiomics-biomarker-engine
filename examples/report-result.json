@@ -1,0 +1,11 @@
+{
+  "project": "multiomics-biomarker-engine",
+  "sources": [
+    "README.md \u00b7 Demo output",
+    "src/mobiomarker/data/synthetic_clinical.csv"
+  ],
+  "status": "Human review required",
+  "count": 30,
+  "denominator": 150,
+  "percent": 20.0
+}

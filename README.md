@@ -1,4 +1,22 @@
-# multiomics-biomarker-engine
+# Molecular biology | Which samples were held out?
+
+Reconcile the evaluation subset with the 120 samples used for fitting.
+
+[![Simulated samples: 150 · Held-out samples: 30](media/review.gif)](media/showcase.mp4)
+
+**30 ÷ 150 × 100 = 20%** · Simulated samples: 150 · Held-out samples: 30
+
+The held-out subset is distinct from the fitting count. Reporting both makes the evaluation easier to interpret. A split within simulated data is not independent clinical validation.
+
+[See the calculation](SHOWCASE.md) · [Source figures](examples/report-input.json) · [Result](examples/report-result.json) · [HD video](media/showcase.mp4) · [Still image](media/showcase-poster.png)
+
+Run `python -m agents.report` locally or [check an answer from Claude or ChatGPT](SHOWCASE.md#check-a-claude-or-chatgpt-answer).
+[Agents](AGENTS.md) · [Skill library](SKILLS.md) · [Report skill](skills/check-report/SKILL.md)
+
+Synthetic project example or software check. The 3D artwork is illustrative. Research and education only.
+
+## Original toolkit: multiomics-biomarker-engine
+<!-- review-end -->
 
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
@@ -173,3 +191,9 @@ Optional extras: none are required. The core runs on numpy, scipy and the standa
 ## License
 
 MIT - see [LICENSE](LICENSE).
+
+
+<!-- agent-showcase -->
+## Synthetic agent showcase
+
+See [SHOWCASE.md](SHOWCASE.md) for the source-linked report, animated walkthrough, and [SKILLS.md](SKILLS.md) index. The example is synthetic and not validated for clinical or regulatory use.
